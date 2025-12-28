@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Price Tracker</title>
+    <link rel="stylesheet" href="style2.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="card">
+        <h1>Product Price Tracker</h1>
+        <p class="subtitle">
+            Get notified when your favorite product price drops
+        </p>
+
+        <form action="/track" method="post">
+            <div class="form-group">
+                <label>Product URL</label>
+                <input type="url" name="url" placeholder="Paste product link here" required>
+            </div>
+
+            <div class="form-group">
+    <label>Target Price (₹)</label>
+    <input 
+        type="text" 
+        name="price" 
+        placeholder="Enter amount" 
+        inputmode="numeric"
+        pattern="[0-9]*"
+        required>
+</div>
+
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <button type="submit">Start Tracking</button>
+        </form>
+
+        <p class="footer-text">
+            You will receive an email alert once the price drops 
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
